@@ -9,7 +9,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://bd.linkedin.com/in/subirbiswasbd)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aispacesubir)
 
-[About](#about-me) · [Education](#education) · [Project](#english-grammar-project) · [Social](#social-media) · [Blogs](#my-blogs)
+[![About](https://img.shields.io/badge/About-333333?style=flat-square&logo=aboutdotme&logoColor=white)](#about-me)
+[![Education](https://img.shields.io/badge/Education-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](#education)
+[![Project](https://img.shields.io/badge/Project-181717?style=flat-square&logo=github&logoColor=white)](#english-grammar-project)
+[![Social](https://img.shields.io/badge/Social-1F8A4C?style=flat-square&logo=linktree&logoColor=white)](#social-media)
+[![Blogs](https://img.shields.io/badge/Blogs-FF5722?style=flat-square&logo=blogger&logoColor=white)](#my-blogs)
 
 </div>
 
