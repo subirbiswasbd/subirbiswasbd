@@ -8,6 +8,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subirbiswasofficial@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://bd.linkedin.com/in/subirbiswasbd)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aispacesubir)
+[![Linktree](https://img.shields.io/badge/Linktree-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/subirbiswasbd)
 
 [![About](https://img.shields.io/badge/About-333333?style=flat-square&logo=aboutdotme&logoColor=white)](#about-me)
 [![Education](https://img.shields.io/badge/Education-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](#education)
