@@ -9,7 +9,11 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://bd.linkedin.com/in/subirbiswasbd)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aispacesubir)
 
+[About](#about-me) · [Education](#education) · [Project](#english-grammar-project) · [Social](#social-media) · [Blogs](#my-blogs)
+
 </div>
+
+---
 
 ## About Me
 
@@ -22,18 +26,22 @@ I share my projects under the name SUBIRBISWASBD. My YouTube channel is AI Space
 ## Education
 
 | Qualification | Year / Session | Institution | Result |
-|---|---|---|---|
+|---|---|---|:---:|
 | Honours in Political Science | 2024–2025 (Second Year) | Gopalganj Government College | Ongoing |
 | HSC, Humanities (Dhaka Board) | 2024 | Government Nazrul College, Satpar, Gopalganj | GPA 4.67 |
 | SSC, Humanities (Dhaka Board) | 2022 | Nizra Sikipara S. K. M. High School | GPA 4.33 |
+| JSC (Dhaka Board) | 2019 | Nizra Sikipara S. K. M. High School | — |
+| PSC | 2016 | 145 No. Nizra Government Primary School | — |
 
 ## Personal Information
 
-- **Full name:** Subir Biswas
-- **Date of birth:** 20 May 2007
-- **Nationality:** Bangladeshi
-- **Religion:** Hinduism (Sanatana Dharma)
-- **Location:** Nizra, Gopalganj Sadar, Gopalganj, Bangladesh
+| | |
+|---|---|
+| **Full name** | Subir Biswas |
+| **Date of birth** | 20 May 2007 |
+| **Nationality** | Bangladeshi |
+| **Religion** | Hinduism (Sanatana Dharma) |
+| **Location** | Nizra, Gopalganj Sadar, Gopalganj, Bangladesh |
 
 ## My Goal
 
@@ -48,7 +56,6 @@ I want to keep improving my skills and build digital projects that are useful to
 *Click the image to watch the video*
 
 [![Live Site](https://img.shields.io/badge/Live_Site-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://subirbiswasbd.github.io/English-Grammar)
-[![Wasmer](https://img.shields.io/badge/Wasmer-4946DD?style=for-the-badge&logo=wasmer&logoColor=white)](https://english-grammar.wasmer.app)
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subirbiswasbd/English-Grammar)
 [![Blog Post](https://img.shields.io/badge/Blog_Post-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://subirbiswasbd.blogspot.com/2026/12/english-grammar-subir-biswas-loading_0334916107.html)
 [![Drive File](https://img.shields.io/badge/Drive_File-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1lKG91p56prTEOuS3To05csbEld_xja9b/view)
@@ -81,7 +88,9 @@ I want to keep improving my skills and build digital projects that are useful to
 
 ## My Blogs
 
-### Education
+<details>
+<summary><b>Education</b></summary>
+<br>
 
 [![Learn With Subir](https://img.shields.io/badge/Learn_With_Subir-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://learnwithsubir.blogspot.com/)
 [![GGC Info BD](https://img.shields.io/badge/GGC_Info_BD-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://ggcinfobd.blogspot.com/)
@@ -90,7 +99,11 @@ I want to keep improving my skills and build digital projects that are useful to
 [![AllClass Homework](https://img.shields.io/badge/AllClass_Homework-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://allclasshomeworkbysubirbiswas.blogspot.com/)
 [![Bangla Solve X](https://img.shields.io/badge/Bangla_Solve_X-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://banglasolvex.blogspot.com/)
 
-### Personal and Tech
+</details>
+
+<details>
+<summary><b>Personal and Tech</b></summary>
+<br>
 
 [![AI Space Subir](https://img.shields.io/badge/AI_Space_Subir-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://aispacesubir.blogspot.com/)
 [![Subir Biswas AI](https://img.shields.io/badge/Subir_Biswas_AI-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasai.blogspot.com/)
@@ -100,7 +113,11 @@ I want to keep improving my skills and build digital projects that are useful to
 [![Subir Biswas X](https://img.shields.io/badge/Subir_Biswas_X-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasx.blogspot.com/)
 [![Love Story](https://img.shields.io/badge/Love_Story-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswaslovestory.blogspot.com/)
 
-### Others
+</details>
+
+<details>
+<summary><b>Others</b></summary>
+<br>
 
 [![Employment Hub](https://img.shields.io/badge/Employment_Hub-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasemploymenthub.blogspot.com/)
 [![Subir Agency](https://img.shields.io/badge/Subir_Agency-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subiragency.blogspot.com/)
@@ -108,6 +125,8 @@ I want to keep improving my skills and build digital projects that are useful to
 [![Unknown Hub BD](https://img.shields.io/badge/Unknown_Hub_BD-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://unknownhubbd.blogspot.com/)
 [![VORVIXA](https://img.shields.io/badge/VORVIXA-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://vorvixaxyz.blogspot.com/)
 [![Natyochitro](https://img.shields.io/badge/Natyochitro-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://natyochitro.blogspot.com/)
+
+</details>
 
 ---
 
