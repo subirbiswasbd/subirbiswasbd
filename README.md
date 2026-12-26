@@ -1,22 +1,25 @@
+<div align="center">
+
 # SUBIR BISWAS (সুবীর বিশ্বাস)
 
-**Student · Web Development Learner · AI Enthusiast · Digital Creator**
+**Political Science Student · Learning Web Development · AI and Content Creation**
 
-[Blog](https://subirbiswasbd.blogspot.com/) · [Email](mailto:subirbiswasofficial@gmail.com) · [LinkedIn](https://bd.linkedin.com/in/subirbiswasbd) · [YouTube](https://youtube.com/@aispacesubir)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://subirbiswasbd.blogspot.com/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subirbiswasofficial@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://bd.linkedin.com/in/subirbiswasbd)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aispacesubir)
 
-## 👋 About Me
+</div>
 
-Namaskar! I'm Subir Biswas from Gopalganj, Bangladesh. I'm a second-year Honours student of Political Science at Gopalganj Government College.
+## About Me
 
-I like learning new things and exploring technology, especially when I can turn an idea into a useful digital project. My main interests are web development, artificial intelligence and digital content creation.
+Namaskar! I'm Subir Biswas from Gopalganj, Bangladesh. I'm in my second year of Political Science Honours at Gopalganj Government College.
 
-## 💻 What I'm Working On
+I enjoy trying out new technology. Right now I'm learning HTML, CSS and JavaScript, and I want to build websites that work well on any device and are easy to use. I also use AI tools for content and video work.
 
-- **Web development:** I'm learning HTML, CSS and JavaScript. My goal is to build websites that are responsive, accessible and easy to use.
-- **AI and creativity:** I explore AI tools that make learning, creative work and everyday tasks easier, with a particular interest in content and video production.
-- **My digital identity:** SUBIRBISWASBD is where I share my interests, projects and learning journey. My YouTube channel, AI Space Subir, focuses on AI and digital creativity.
+I share my projects under the name SUBIRBISWASBD. My YouTube channel is AI Space Subir.
 
-## 🎓 Education
+## Education
 
 | Qualification | Year / Session | Institution | Result |
 |---|---|---|---|
@@ -24,7 +27,7 @@ I like learning new things and exploring technology, especially when I can turn 
 | HSC, Humanities (Dhaka Board) | 2024 | Government Nazrul College, Satpar, Gopalganj | GPA 4.67 |
 | SSC, Humanities (Dhaka Board) | 2022 | Nizra Sikipara S. K. M. High School | GPA 4.33 |
 
-## 📋 Personal Information
+## Personal Information
 
 - **Full name:** Subir Biswas
 - **Date of birth:** 20 May 2007
@@ -32,58 +35,84 @@ I like learning new things and exploring technology, especially when I can turn 
 - **Religion:** Hinduism (Sanatana Dharma)
 - **Location:** Nizra, Gopalganj Sadar, Gopalganj, Bangladesh
 
-## 🎯 My Vision
+## My Goal
 
-I want to keep improving my skills and build digital projects that make a positive difference. To me, curiosity, patience and steady effort are what real growth is made of.
+I want to keep improving my skills and build digital projects that are useful to people.
 
-## 📘 English Grammar Project
+## English Grammar Project
 
-- [Live site (GitHub Pages)](https://subirbiswasbd.github.io/English-Grammar)
-- [Live site (Wasmer)](https://english-grammar.wasmer.app)
-- [Source code](https://github.com/subirbiswasbd/English-Grammar)
-- [Blog post](https://subirbiswasbd.blogspot.com/2026/12/english-grammar-subir-biswas-loading_0334916107.html)
-- [Video](https://youtu.be/mRHQd44imVc)
-- [Drive file](https://drive.google.com/file/d/1lKG91p56prTEOuS3To05csbEld_xja9b/view)
+<div align="center">
 
-## 🌐 Websites
+[![Watch the video](https://img.youtube.com/vi/mRHQd44imVc/hqdefault.jpg)](https://youtu.be/mRHQd44imVc)
+
+*Click the image to watch the video*
+
+[![Live Site](https://img.shields.io/badge/Live_Site-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://subirbiswasbd.github.io/English-Grammar)
+[![Wasmer](https://img.shields.io/badge/Wasmer-4946DD?style=for-the-badge&logo=wasmer&logoColor=white)](https://english-grammar.wasmer.app)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subirbiswasbd/English-Grammar)
+[![Blog Post](https://img.shields.io/badge/Blog_Post-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://subirbiswasbd.blogspot.com/2026/12/english-grammar-subir-biswas-loading_0334916107.html)
+[![Drive File](https://img.shields.io/badge/Drive_File-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1lKG91p56prTEOuS3To05csbEld_xja9b/view)
+
+</div>
+
+## Social Media
+
+[![YouTube AI Space Subir](https://img.shields.io/badge/AI_Space_Subir-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aispacesubir)
+[![YouTube Bangla Solve X](https://img.shields.io/badge/Bangla_Solve_X-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@banglasolvex)
+[![TikTok subirbiswasbd](https://img.shields.io/badge/subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd)
+[![TikTok subirbiswasx](https://img.shields.io/badge/subirbiswasx-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasx)
+[![TikTok subir_agency](https://img.shields.io/badge/subir__agency-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subir_agency)
+[![X subirbiswasbd](https://img.shields.io/badge/subirbiswasbd-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/subirbiswasbd)
+[![X subirbiswasx](https://img.shields.io/badge/subirbiswasx-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/subirbiswasx)
+[![Instagram](https://img.shields.io/badge/Instagram-FF0069?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subirbiswasbd)
+[![Threads](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@subirbiswasbd)
+[![Bluesky](https://img.shields.io/badge/Bluesky-1185FE?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/subirbiswasbd.bsky.social)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/u/subirbiswasbd)
+[![Snapchat](https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/add/subirbiswasbd)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/subirbiswasbd)
+
+## Profiles
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/subirbiswasbd)
+[![About.me](https://img.shields.io/badge/About.me-333333?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://about.me/subirbiswasbd)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@subirbiswasbd)
+[![Quora](https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white)](https://bn.quora.com/profile/Subir-Biswas-74)
+[![Pinterest](https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white)](https://www.pinterest.com/subirbiswasbd)
+
+## My Blogs
 
 ### Education
-- [Learn With Subir](https://learnwithsubir.blogspot.com/)
-- [GGC Info BD](https://ggcinfobd.blogspot.com/)
-- [HSC Educational Network](https://subirbiswashsceducationalnetwork.blogspot.com/)
-- [SSC Educational Network](https://subirbiswasssceducationalnetwork.blogspot.com/)
-- [AllClass Homework](https://allclasshomeworkbysubirbiswas.blogspot.com/)
-- [Bangla Solve X](https://banglasolvex.blogspot.com/)
+
+[![Learn With Subir](https://img.shields.io/badge/Learn_With_Subir-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://learnwithsubir.blogspot.com/)
+[![GGC Info BD](https://img.shields.io/badge/GGC_Info_BD-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://ggcinfobd.blogspot.com/)
+[![HSC Network](https://img.shields.io/badge/HSC_Network-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswashsceducationalnetwork.blogspot.com/)
+[![SSC Network](https://img.shields.io/badge/SSC_Network-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasssceducationalnetwork.blogspot.com/)
+[![AllClass Homework](https://img.shields.io/badge/AllClass_Homework-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://allclasshomeworkbysubirbiswas.blogspot.com/)
+[![Bangla Solve X](https://img.shields.io/badge/Bangla_Solve_X-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://banglasolvex.blogspot.com/)
 
 ### Personal and Tech
-- [AI Space Subir](https://aispacesubir.blogspot.com/)
-- [Subir Biswas AI](https://subirbiswasai.blogspot.com/)
-- [Subir Biswas Official](https://subirbiswasofficial.blogspot.com/)
-- [Subir Biswas Blogger](https://subirbiswasblogger.blogspot.com/)
-- [Personal Website](https://subirbiswaspersonalwebsite.blogspot.com/)
-- [Subir Biswas X](https://subirbiswasx.blogspot.com/)
-- [Love Story](https://subirbiswaslovestory.blogspot.com/)
+
+[![AI Space Subir](https://img.shields.io/badge/AI_Space_Subir-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://aispacesubir.blogspot.com/)
+[![Subir Biswas AI](https://img.shields.io/badge/Subir_Biswas_AI-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasai.blogspot.com/)
+[![Official](https://img.shields.io/badge/Official-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasofficial.blogspot.com/)
+[![Blogger](https://img.shields.io/badge/Subir_Biswas_Blogger-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasblogger.blogspot.com/)
+[![Personal Website](https://img.shields.io/badge/Personal_Website-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswaspersonalwebsite.blogspot.com/)
+[![Subir Biswas X](https://img.shields.io/badge/Subir_Biswas_X-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasx.blogspot.com/)
+[![Love Story](https://img.shields.io/badge/Love_Story-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswaslovestory.blogspot.com/)
 
 ### Others
-- [Employment Hub](https://subirbiswasemploymenthub.blogspot.com/)
-- [Subir Agency](https://subiragency.blogspot.com/)
-- [Themivora](https://themivora.blogspot.com/)
-- [Unknown Hub BD](https://unknownhubbd.blogspot.com/)
-- [VORVIXA](https://vorvixaxyz.blogspot.com/)
-- [Natyochitro](https://natyochitro.blogspot.com/)
 
-## 📺 YouTube
-- [AI Space Subir](https://youtube.com/@aispacesubir)
-- [Bangla Solve X](https://youtube.com/@banglasolvex)
-
-## 🔗 Profiles
-[GitHub](https://github.com/subirbiswasbd) · [About.me](https://about.me/subirbiswasbd) · [LinkedIn](https://bd.linkedin.com/in/subirbiswasbd) · [Medium](https://medium.com/@subirbiswasbd) · [Quora](https://bn.quora.com/profile/Subir-Biswas-74) · [Pinterest](https://www.pinterest.com/subirbiswasbd)
-
-## 📱 Social Media
-- **TikTok:** [@subirbiswasbd](https://www.tiktok.com/@subirbiswasbd) · [@subirbiswasx](https://www.tiktok.com/@subirbiswasx) · [@subir_agency](https://www.tiktok.com/@subir_agency)
-- **X:** [@subirbiswasbd](https://x.com/subirbiswasbd) · [@subirbiswasx](https://x.com/subirbiswasx)
-- **Others:** [Instagram](https://www.instagram.com/subirbiswasbd) · [Threads](https://www.threads.com/@subirbiswasbd) · [Bluesky](https://bsky.app/profile/subirbiswasbd.bsky.social) · [Reddit](https://www.reddit.com/u/subirbiswasbd) · [Snapchat](https://www.snapchat.com/add/subirbiswasbd) · [Discord](https://discord.com/users/subirbiswasbd)
+[![Employment Hub](https://img.shields.io/badge/Employment_Hub-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subirbiswasemploymenthub.blogspot.com/)
+[![Subir Agency](https://img.shields.io/badge/Subir_Agency-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://subiragency.blogspot.com/)
+[![Themivora](https://img.shields.io/badge/Themivora-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://themivora.blogspot.com/)
+[![Unknown Hub BD](https://img.shields.io/badge/Unknown_Hub_BD-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://unknownhubbd.blogspot.com/)
+[![VORVIXA](https://img.shields.io/badge/VORVIXA-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://vorvixaxyz.blogspot.com/)
+[![Natyochitro](https://img.shields.io/badge/Natyochitro-FF5722?style=flat-square&logo=blogger&logoColor=white)](https://natyochitro.blogspot.com/)
 
 ---
 
-Thank you for visiting my profile. I look forward to connecting with people from around the world.
+<div align="center">
+
+Thanks for visiting my profile.
+
+</div>
