@@ -55,7 +55,7 @@ I want to keep improving my skills and build digital projects that are useful to
 
 <div align="center">
 
-[![Watch the video](https://img.youtube.com/vi/mRHQd44imVc/hqdefault.jpg)](https://youtu.be/mRHQd44imVc)
+[![Watch the video](https://img.youtube.com/vi/x5-BkkagTAQ/hqdefault.jpg)](https://youtube.com/shorts/x5-BkkagTAQ)
 
 *Click the image to watch the video*
 
