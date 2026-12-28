@@ -77,6 +77,7 @@ I want to keep improving my skills and build digital projects that are useful to
 
 [![YouTube AI Space Subir](https://img.shields.io/badge/AI_Space_Subir-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@aispacesubir)
 [![YouTube Bangla Solve X](https://img.shields.io/badge/Bangla_Solve_X-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@banglasolvex)
+[![YouTube subirbiswasbd](https://img.shields.io/badge/subirbiswasbd-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@subirbiswasbd)
 [![TikTok subirbiswasbd](https://img.shields.io/badge/subirbiswasbd-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasbd)
 [![TikTok subirbiswasx](https://img.shields.io/badge/subirbiswasx-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subirbiswasx)
 [![TikTok subir_agency](https://img.shields.io/badge/subir__agency-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@subir_agency)
