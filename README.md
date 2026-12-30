@@ -24,9 +24,9 @@
 
 Namaskar! I'm Subir Biswas from Gopalganj, Bangladesh. I'm in my second year of Political Science Honours at Gopalganj Government College.
 
-I enjoy trying out new technology. Right now I'm learning HTML, CSS and JavaScript, and I want to build websites that work well on any device and are easy to use. I also use AI tools for content and video work.
+I love exploring new technology. Right now I'm learning HTML, CSS and JavaScript to become a skilled web developer, and I enjoy building clean, responsive websites that look beautiful on every device. I also create Bengali educational content, AI videos and presentations using modern AI tools.
 
-I share my projects under the name SUBIRBISWASBD. My YouTube channel is AI Space Subir.
+I share all my projects and content under the name **SUBIRBISWASBD**. My YouTube channels are **AI Space Subir**, **Subir Biswas BD** and **Bangla Solve X**.
 
 ## Education
 
@@ -50,15 +50,16 @@ I share my projects under the name SUBIRBISWASBD. My YouTube channel is AI Space
 
 ## My Goal
 
-I want to keep improving my skills and build digital projects that are useful to people.
+My goal is to keep improving my skills every day and build useful, professional digital projects that help people learn and grow.
 
-## Introduction Video
+## Introduction Videos
 
 <div align="center">
 
-[![Watch the video](https://img.youtube.com/vi/x5-BkkagTAQ/hqdefault.jpg)](https://youtube.com/shorts/x5-BkkagTAQ)
+[![My Introduction](https://img.youtube.com/vi/FZJ8ErRBKLE/hqdefault.jpg)](https://youtube.com/shorts/FZJ8ErRBKLE)
+[![Neelima - My AI Assistant](https://img.youtube.com/vi/MSuPVkQRiXY/hqdefault.jpg)](https://youtube.com/shorts/MSuPVkQRiXY)
 
-*Click the image to watch the video*
+*Left: my introduction · Right: নীলিমা, my AI personal assistant — click an image to watch*
 
 </div>
 
@@ -89,6 +90,7 @@ I want to keep improving my skills and build digital projects that are useful to
 [![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/u/subirbiswasbd)
 [![Snapchat](https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://www.snapchat.com/add/subirbiswasbd)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/subirbiswasbd)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/su_bir)
 
 ## Profiles
 
@@ -144,6 +146,6 @@ I want to keep improving my skills and build digital projects that are useful to
 
 <div align="center">
 
-Thanks for visiting my profile.
+Thanks for visiting my profile. **SUBIR BISWAS · SUBIRBISWASBD**
 
 </div>
